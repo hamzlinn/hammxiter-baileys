@@ -1,7 +1,7 @@
 {
   "name": "@hammxiterr/baileys",
   "type": "module",
-  "version": "7.3.3",
+  "version": "7.3.4",
   "description": "Hammxiter — TypeScript library for the WhatsApp Web API, a fork of Baileys 7.x by WhiskeySockets. Docs: https://baileys.wiki",
   "keywords": [
     "hammxiter",
@@ -64,7 +64,7 @@
     "long": "^5.2.3",
     "lru-cache": "^11.1.0",
     "pino": "^9.6",
-    "protococktail": "^3.1058448691.0",
+    "protococktail": "^3.1060740457.1",
     "baileys-core": "^0.6.1",
     "libsignal": "^7.0.1",
     "ws": "^8.21.0"

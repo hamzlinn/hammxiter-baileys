@@ -64,4 +64,4 @@ jobs:
         env:
           SOCKET_URL: "wss://127.0.0.1:8080/ws/chat"
           ADV_SECRET_KEY: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
-        run: pnpm --filter hammxiter test:bun-e2e
+        run: pnpm --filter @hammxiterr/baileys test:bun-e2e
