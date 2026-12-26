@@ -1,30 +1,27 @@
 {
-  "name": "baileys",
+  "name": "hammxiter",
   "type": "module",
   "version": "7.3.1",
-  "description": "TypeScript library for the WhatsApp Web API, actively maintained by WhiskeySockets. Docs: https://baileys.wiki",
+  "description": "Hammxiter — TypeScript library for the WhatsApp Web API, a fork of Baileys 7.x by WhiskeySockets. Docs: https://baileys.wiki",
   "keywords": [
+    "hammxiter",
     "baileys",
     "whatsapp",
     "whatsapp-web",
     "whatsapp-api",
+    "whatsapp-bot",
     "typescript",
     "signal-protocol",
     "automation"
   ],
-  "homepage": "https://baileys.wiki",
+  "homepage": "https://github.com/fanzadigital/hammxiter#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WhiskeySockets/Baileys.git",
+    "url": "git+https://github.com/fanzadigital/hammxiter.git",
     "directory": "packages/baileys"
   },
-  "funding": [
-    "https://purpshell.dev/sponsor",
-    "https://github.com/sponsors/jlucaso1",
-    "https://github.com/sponsors/vinikjkkj"
-  ],
   "license": "MIT",
-  "author": "Rajeh Taher",
+  "author": "fanzadigital",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
@@ -65,9 +62,9 @@
     "long": "^5.2.3",
     "lru-cache": "^11.1.0",
     "pino": "^9.6",
-    "protococktail": "workspace:^",
-    "baileys-core": "workspace:^",
-    "libsignal": "workspace:^",
+    "protococktail": "^3.1058448691.0",
+    "baileys-core": "^0.6.1",
+    "libsignal": "^7.0.1",
     "ws": "^8.21.0"
   },
   "devDependencies": {
