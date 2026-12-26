@@ -3,7 +3,7 @@ title: "MessageRetryManager"
 description: "Class MessageRetryManager in the Baileys API."
 ---
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:72](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L72)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:72](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L72)
 
 ## Constructors
 
@@ -11,7 +11,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:72](https://github.com/W
 
 > **new MessageRetryManager**(`logger`, `maxMsgRetryCount`, `recentMessageCache`): [`MessageRetryManager`](/api-reference/classes/MessageRetryManager)
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:115](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L115)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:115](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L115)
 
 #### Parameters
 
@@ -37,7 +37,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:115](https://github.com/
 
 > **addRecentMessage**(`to`, `id`, `message`, `options`?): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:149](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L149)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:149](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L149)
 
 Add a recent message to the cache for retry handling
 
@@ -71,7 +71,7 @@ Add a recent message to the cache for retry handling
 
 > **cancelPendingPhoneRequest**(`messageId`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:362](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L362)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:362](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L362)
 
 Cancel pending phone request
 
@@ -91,7 +91,7 @@ Cancel pending phone request
 
 > **clear**(): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:371](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L371)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:371](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L371)
 
 #### Returns
 
@@ -103,7 +103,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:371](https://github.com/
 
 > **deleteBaseKey**(`addr`, `msgId`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:409](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L409)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:409](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L409)
 
 #### Parameters
 
@@ -125,7 +125,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:409](https://github.com/
 
 > **deleteRecentMessage**(`to`, `id`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:171](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L171)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:171](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L171)
 
 Drop a message from the cache, e.g. once it is revoked, so a later retry
 receipt cannot resend its content
@@ -150,7 +150,7 @@ receipt cannot resend its content
 
 > **getRecentMessage**(`to`, `id`): `undefined` \| [`RecentMessage`](/api-reference/interfaces/RecentMessage)
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:180](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L180)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:180](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L180)
 
 Get a recent message from the cache
 
@@ -174,7 +174,7 @@ Get a recent message from the cache
 
 > **getRetryCount**(`messageId`): `number`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:281](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L281)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:281](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L281)
 
 Get retry count for a message
 
@@ -194,7 +194,7 @@ Get retry count for a message
 
 > **hasExceededMaxRetries**(`messageId`): `boolean`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:295](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L295)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:295](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L295)
 
 Check if message has exceeded maximum retry attempts
 
@@ -214,7 +214,7 @@ Check if message has exceeded maximum retry attempts
 
 > **hasSameBaseKey**(`addr`, `msgId`, `baseKey`): `boolean`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:396](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L396)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:396](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L396)
 
 #### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:396](https://github.com/
 
 > **incrementRetryCount**(`messageId`): `number`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:272](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L272)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:272](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L272)
 
 Increment retry counter for a message
 
@@ -260,7 +260,7 @@ Increment retry counter for a message
 
 > **isGroupStatusMessage**(`to`, `id`): `boolean`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:187](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L187)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:187](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L187)
 
 True when the message was sent as a group status, even after its cache entry was removed
 
@@ -284,7 +284,7 @@ True when the message was sent as a group status, even after its cache entry was
 
 > **isMacError**(`errorCode`): `boolean`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:265](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L265)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:265](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L265)
 
 Check if an error code indicates a MAC failure
 
@@ -304,7 +304,7 @@ Check if an error code indicates a MAC failure
 
 > **markRetryFailed**(`messageId`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:337](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L337)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:337](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L337)
 
 Mark retry as failed. The counter stays until it expires, so that another delivery
 of the same message does not start over.
@@ -325,7 +325,7 @@ of the same message does not start over.
 
 > **markRetrySuccess**(`messageId`, `destination`?): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:323](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L323)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:323](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L323)
 
 Mark retry as successful
 
@@ -349,7 +349,7 @@ Mark retry as successful
 
 > **parseRetryErrorCode**(`errorAttr`): `undefined` \| [`RetryReason`](/api-reference/enumerations/RetryReason)
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:244](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L244)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:244](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L244)
 
 Parse error code from retry receipt's retry node.
 Returns undefined if no error code is present.
@@ -370,7 +370,7 @@ Returns undefined if no error code is present.
 
 > **restoreRetryCount**(`messageId`, `retryCount`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:286](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L286)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:286](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L286)
 
 Restore a persisted retry count, without lowering the in-memory one
 
@@ -394,7 +394,7 @@ Restore a persisted retry count, without lowering the in-memory one
 
 > **saveBaseKey**(`addr`, `msgId`, `baseKey`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:392](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L392)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:392](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L392)
 
 #### Parameters
 
@@ -420,7 +420,7 @@ Defined in: [baileys/src/Utils/message-retry-manager.ts:392](https://github.com/
 
 > **schedulePhoneRequest**(`messageId`, `callback`, `delay`): `void`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:346](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L346)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:346](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L346)
 
 Schedule a phone request with delay
 
@@ -448,7 +448,7 @@ Schedule a phone request with delay
 
 > **shouldRecreateSession**(`jid`, `hasSession`, `errorCode`?): `object`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:195](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L195)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:195](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L195)
 
 Check if a session should be recreated based on retry count, history, and error code.
 MAC errors (codes 4 and 7) trigger immediate session recreation regardless of timeout.
@@ -485,7 +485,7 @@ MAC errors (codes 4 and 7) trigger immediate session recreation regardless of ti
 
 > **tryIncrement**(`messageId`): `object`
 
-Defined in: [baileys/src/Utils/message-retry-manager.ts:308](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L308)
+Defined in: [baileys/src/Utils/message-retry-manager.ts:308](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/message-retry-manager.ts#L308)
 
 Atomic check-and-increment: returns `{ proceed: true, count }` if the
 retry attempt is allowed (and the counter was incremented), or

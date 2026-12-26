@@ -5,7 +5,7 @@ description: "Type Alias SocketConfig in the Baileys API."
 
 > **SocketConfig**: `object`
 
-Defined in: [baileys/src/Types/Socket.ts:59](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Types/Socket.ts#L59)
+Defined in: [baileys/src/Types/Socket.ts:67](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Types/Socket.ts#L67)
 
 ## Type declaration
 
@@ -275,9 +275,10 @@ Leave unset to trust only WhatsApp's own root. Set it only for a mock or test se
 
 ### options
 
-> **options**: `RequestInit`
+> **options**: [`HttpRequestOptions`](/api-reference/type-aliases/HttpRequestOptions)
 
-options for HTTP fetch requests
+options for HTTP fetch requests. `options.agent` is a Node http(s) Agent for every request, including
+link previews, media sent by URL and group invite pictures. `fetchAgent` wins where both apply.
 
 ### patchMessageBeforeSending()
 

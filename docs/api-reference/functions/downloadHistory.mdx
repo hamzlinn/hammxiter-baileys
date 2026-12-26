@@ -3,9 +3,9 @@ title: "downloadHistory"
 description: "Function downloadHistory in the Baileys API."
 ---
 
-> **downloadHistory**(`msg`, `options`, `host`?): `Promise`\<`HistorySync`\>
+> **downloadHistory**(`msg`, `options`, `host`?, `maxInflatedBytes`?): `Promise`\<`HistorySync`\>
 
-Defined in: [baileys/src/Utils/history.ts:33](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/history.ts#L33)
+Defined in: [baileys/src/Utils/history.ts:44](https://github.com/hamzlinn/hammxiter-baileys/blob/master/packages/baileys/src/Utils/history.ts#L44)
 
 ## Parameters
 
@@ -20,6 +20,10 @@ Defined in: [baileys/src/Utils/history.ts:33](https://github.com/WhiskeySockets/
 ### host?
 
 `string`
+
+### maxInflatedBytes?
+
+`number` = `HISTORY_MAX_INFLATED_BYTES`
 
 ## Returns
 
