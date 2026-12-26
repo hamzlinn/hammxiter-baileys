@@ -82,7 +82,7 @@ jobs:
           echo "Publishing with dist-tag: $tag"
 
       - name: Build baileys
-        run: pnpm --filter baileys build
+        run: pnpm --filter hammxiter build
 
       # npm publish does NOT rewrite the `workspace:` protocol (only pnpm/yarn do) and the
       # root has no `workspaces` field, so the published manifest would keep `workspace:^`

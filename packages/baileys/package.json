@@ -14,10 +14,10 @@
     "signal-protocol",
     "automation"
   ],
-  "homepage": "https://github.com/fanzadigital/hammxiter#readme",
+  "homepage": "https://github.com/hamzlinn/hammxiter#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fanzadigital/hammxiter.git",
+    "url": "git+https://github.com/hamzlinn/hammxiter.git",
     "directory": "packages/baileys"
   },
   "license": "MIT",

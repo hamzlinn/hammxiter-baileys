@@ -25,6 +25,8 @@ export type BrowsersMap = {
 	ubuntu(browser: string): [string, string, string]
 	macOS(browser: string): [string, string, string]
 	baileys(browser: string): [string, string, string]
+	/** Hammxiter branding, kept alongside the legacy `baileys` key for compatibility */
+	hammxiter(browser: string): [string, string, string]
 	windows(browser: string): [string, string, string]
 	android(browser: string): [string, string, string]
 	appropriate(browser: string): [string, string, string]
